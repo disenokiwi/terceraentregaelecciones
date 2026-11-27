@@ -436,3 +436,9 @@ img.foto.lista{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit
 .sec.t04>.wrap>p.txt:nth-of-type(-n+2),.sec.t05>.wrap>p.txt:first-of-type{text-align:center}
 .sec.t04>.wrap>p.txt .clave,.sec.t05>.wrap>p.txt .clave{display:block;text-align:center;margin-left:auto;margin-right:auto;text-wrap:balance}
 .partido .foto-p.ejecutivo{object-position:50% 50%}
+.tri .tri-t .precedente{font-weight:800;color:#ddf086}
+/* fotos de alcaldes entre los dos párrafos */
+.reel.enmedio{display:flex;flex-direction:column;align-items:center;gap:28px;max-width:none}
+.reel.enmedio>p.txt{margin:0;max-width:820px;text-align:center}
+.reel.enmedio .fotos{justify-content:center;gap:clamp(28px,5vw,64px)}
+.esc .card p+p{margin-top:14px}
