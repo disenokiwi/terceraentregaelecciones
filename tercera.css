@@ -418,3 +418,21 @@ sup a{color:var(--olive);text-decoration:none;font-weight:700;padding:0 2px}
 .esc .up .flecha{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17l6-6 4 4 8-8M14.500 7H21v6.500'/%3E%3C/svg%3E")}
 .esc .down .flecha{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7l6 6 4-4 8 8M14.500 17H21v-6.500'/%3E%3C/svg%3E")}
 @media(max-width:860px){.esc.grid{gap:60px}.esc .card.down{border:0}}
+img.foto.lista{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;padding:0;border:0;background:none}
+.credito.sigue{margin-top:4px}
+.pano .card img.foto.lista{width:calc(100% + 2 * clamp(22px,2.4vw,32px));max-width:none}
+/* fotos junto al texto y logos de gremios */
+.partido .foto-p{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover;border-radius:20px}
+.partido.inv>.foto-p{order:-1}
+.partido .foto-p.consulta{object-position:50% 50%}
+.partido .foto-p.ejecutivo{object-position:34% 50%}
+.logos-gremios{grid-template-columns:1fr}
+.logos-gremios .logo-g{display:grid;place-items:center;height:130px;padding:18px 28px;box-sizing:border-box;border-radius:20px;background:#fff}
+.logos-gremios .logo-g img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.logos-gremios .logo-g img[src*="congope"]{width:230px}
+.logos-gremios .logo-g img[src*="ame"]{width:300px}
+@media(max-width:860px){.partido.inv>.foto-p{order:0}}
+/* introducciones de 04 y 05 centradas */
+.sec.t04>.wrap>p.txt:nth-of-type(-n+2),.sec.t05>.wrap>p.txt:first-of-type{text-align:center}
+.sec.t04>.wrap>p.txt .clave,.sec.t05>.wrap>p.txt .clave{display:block;text-align:center;margin-left:auto;margin-right:auto;text-wrap:balance}
+.partido .foto-p.ejecutivo{object-position:50% 50%}
